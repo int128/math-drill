@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import './App.css'
+import { EnglishForest } from './components/EnglishForest'
 import { PlayingScreen } from './components/PlayingScreen'
 import type { AppPhase, KukuMode, KukuPair, KukuTableHole, Level } from './types'
 import { generateKukuPairs, generateKukuTableHoles, LEVELS, TOTAL_QUESTIONS } from './utils'
@@ -30,12 +31,19 @@ function App() {
 
   const backToSelect = () => setAppPhase('select')
 
+  if (appPhase === 'english') {
+    return <EnglishForest onBack={backToSelect} />
+  }
+
   // ---- Level select screen ----
   if (appPhase === 'select') {
     return (
       <div className="app">
         <header className="header">
           <h1 className="title">けいさんドリル</h1>
+          <button className="english-link" type="button" onClick={() => setAppPhase('english')}>
+            🌳 えいごの もり
+          </button>
         </header>
         <main className="main">
           <p className="level-heading">レベルをえらんでね</p>

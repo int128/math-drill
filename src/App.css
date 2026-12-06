@@ -29,6 +29,28 @@
   text-shadow: 2px 3px 0 rgba(123, 31, 162, 0.15);
 }
 
+.english-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: #fff;
+  color: #2e7d32;
+  font-size: 1rem;
+  font-weight: 900;
+  text-decoration: none;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.12);
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.english-link:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.12);
+}
+
 .score-area {
   display: flex;
   align-items: center;
