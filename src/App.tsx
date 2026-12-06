@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 import './App.css'
-import { PlayingScreen } from './components/PlayingScreen'
 import { EnglishForest } from './components/EnglishForest'
+import { PlayingScreen } from './components/PlayingScreen'
 import type { AppPhase, KukuMode, KukuPair, KukuTableHole, Level } from './types'
 import { generateKukuPairs, generateKukuTableHoles, LEVELS, TOTAL_QUESTIONS } from './utils'
 
