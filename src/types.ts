@@ -1,6 +1,6 @@
 export type Operator = '+' | '-' | '*'
 export type Difficulty = 'easy' | 'hard'
-export type AppPhase = 'select' | 'kuku-select' | 'playing' | 'clear'
+export type AppPhase = 'select' | 'kuku-select' | 'playing' | 'clear' | 'english'
 export type Phase = 'question' | 'correct' | 'wrong' | 'hint'
 export type KukuMode = 'order' | 'shuffle'
 
