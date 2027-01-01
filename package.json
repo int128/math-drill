@@ -23,7 +23,7 @@
     "@vitejs/plugin-react": "6.4.0",
     "pnpm": "12.26.0",
     "typescript": "7.0.2",
-    "vite": "8.4.5"
+    "vite": "8.4.6"
   },
   "packageManager": "pnpm@12.26.0"
 }
